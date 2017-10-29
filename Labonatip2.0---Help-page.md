@@ -1,7 +1,7 @@
 Welcome to the Labonatip2.0 wiki!
 
 
-#Help page
+#What's this?
 
 this is the help
 
